@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sentence Showdown</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Stage 1: Input -->
+    <div id="input-stage" class="stage">
+      <h1>Sentence Showdown!</h1>
+      <p>Paste your 16 sentences below (one per line):</p>
+      <textarea id="sentence-input" rows="16" placeholder="Enter sentences..."></textarea>
+      <button id="start-btn">Start Tournament</button>
+    </div>
+
+    <!-- Stage 2: Matchups -->
+    <div id="match-stage" class="stage hidden">
+      <h2 id="round-info">Round 1</h2>
+      <p id="match-info">Match 1 of 8</p>
+      <div class="matchup">
+        <div id="sentenceA" class="sentence-card"></div>
+        <div class="vs">VS</div>
+        <div id="sentenceB" class="sentence-card"></div>
+      </div>
+      <div class="buttons">
+        <button id="chooseA">Choose A</button>
+        <button id="chooseB">Choose B</button>
+      </div>
+    </div>
+
+    <!-- Stage 3: Final Four -->
+    <div id="final-stage" class="stage hidden">
+      <h2>🎉 Your Final Four Sentences 🎉</h2>
+      <ul id="final-four"></ul>
+      <button id="copy-btn">Copy Final Four</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
